@@ -17,6 +17,7 @@
     "foundation-sites": "^6.7.5",
     "highlight.js": "^11.11.1",
     "inline-attacher": "^0.0.7",
+    "jquery": "^3.8.0",
     "jsrender": "^1.0.15",
     "leaflet.featuregroup.subgroup": "^1.0.2",
     "tom-select": "2.2.2"
