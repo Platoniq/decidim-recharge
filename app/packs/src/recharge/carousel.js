@@ -13,6 +13,15 @@ const button = (className, label, text, onClick) => {
   return element;
 };
 
+const externalIcon = () => {
+  const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  Object.entries({ class: "external-icon", viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true" }).forEach(([name, value]) => icon.setAttribute(name, value));
+  path.setAttribute("d", "M10 6V8H5V19H16V14H18V20C18 20.5523 17.5523 21 17 21H4C3.44772 21 3 20.5523 3 20V7C3 6.44772 3.44772 6 4 6H10ZM21 3V11H19V6.413L11.2071 14.2071L9.79289 12.7929L17.585 5H13V3H21Z");
+  icon.append(path);
+  return icon;
+};
+
 const startCarousel = (container) => {
   const wrapper = container.querySelector(".carousel-wrapper");
   const slides = container.querySelector(".carousel-slides");
@@ -20,6 +29,12 @@ const startCarousel = (container) => {
   if (!wrapper || !slides || total < 2) {
     return;
   }
+
+  container.querySelectorAll('.carousel-slide a.button[target="_blank"]').forEach((link) => {
+    if (!link.querySelector(".external-icon")) {
+      link.append(externalIcon());
+    }
+  });
 
   // Leftovers of the original controls
   container.querySelectorAll(".carousel-nav, .carousel-indicators").forEach((element) => element.remove());
