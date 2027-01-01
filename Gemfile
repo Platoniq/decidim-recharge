@@ -28,6 +28,10 @@ gem "wicked_pdf", "~> 2.1"
 gem "sidekiq", "~> 6.0"
 gem "sidekiq-cron"
 
+# The server runs Ubuntu 20.04 (glibc 2.31) and the precompiled nokogiri 1.20 needs glibc 2.34.
+# Remove this line once the server runs Ubuntu 22.04 or newer.
+gem "nokogiri", "~> 1.19.8"
+
 group :development, :test do
   gem "byebug", "~> 11.0", platform: :mri
   gem "rubocop-faker"
