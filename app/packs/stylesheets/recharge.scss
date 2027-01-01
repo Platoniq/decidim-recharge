@@ -49,3 +49,8 @@
   background: var(--primary);
   color: $black !important;
 }
+
+// The links to Meetings and Activity are not shown in the header
+.main-bar__links-desktop__item-wrapper {
+  display: none;
+}

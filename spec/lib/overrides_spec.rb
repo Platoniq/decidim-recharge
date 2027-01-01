@@ -12,6 +12,7 @@ checksums = [
       # layouts
       "/app/views/layouts/decidim/_head_extra.html.erb" => "25642b423f3b3a1ac9c69bf558a6b791",
       "/app/views/layouts/decidim/_logo.html.erb" => "e6e7c1e8c1fb3954760c768b9f051b3b",
+      "/app/views/layouts/decidim/footer/_main_links.html.erb" => "dd8116c2efb970bb6d5f3d2e24d14f24",
       "/app/views/layouts/decidim/footer/_main_social_media_links.html.erb" => "5b57ccb9eefce8bf5a3d9ea44c3d67cd",
       "/app/views/layouts/decidim/footer/_mini.html.erb" => "c67cc97db27cdcf926f60682e399f688",
       "/app/cells/decidim/content_blocks/footer_sub_hero/show.erb" => "035de9ede46f4aed34fb11352dde98c1",
