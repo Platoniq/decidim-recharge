@@ -10,20 +10,20 @@ checksums = [
     package: "decidim-core",
     files: {
       # layouts
-      "/app/views/layouts/decidim/_head_extra.html.erb" => "1b8237357754cf519f4e418135f78440",
-      "/app/views/layouts/decidim/_logo.html.erb" => "9714a2447e07f302c499ff588253a2f2",
-      "/app/views/layouts/decidim/footer/_main_social_media_links.html.erb" => "55465bee8d94bfef06d1e57202dae6b6",
-      "/app/views/layouts/decidim/footer/_mini.html.erb" => "ccead2f5f20557ea4db1501de943f82b",
-      "/app/cells/decidim/content_blocks/footer_sub_hero/show.erb" => "7cc7e6378786032a70e700a3273d1198",
+      "/app/views/layouts/decidim/_head_extra.html.erb" => "25642b423f3b3a1ac9c69bf558a6b791",
+      "/app/views/layouts/decidim/_logo.html.erb" => "e6e7c1e8c1fb3954760c768b9f051b3b",
+      "/app/views/layouts/decidim/footer/_main_social_media_links.html.erb" => "5b57ccb9eefce8bf5a3d9ea44c3d67cd",
+      "/app/views/layouts/decidim/footer/_mini.html.erb" => "c67cc97db27cdcf926f60682e399f688",
+      "/app/cells/decidim/content_blocks/footer_sub_hero/show.erb" => "035de9ede46f4aed34fb11352dde98c1",
       "/app/cells/decidim/content_blocks/sub_hero/show.erb" => "1624a0f9382010481af8c2b94bdd61fe",
-      "/app/models/decidim/organization.rb" => "04eaf4467a1e0d891251c5cedf71f5e4" # add linkedin to social handlers
+      "/app/models/decidim/organization.rb" => "977969a742ef2ef7515395fcf6951df7" # add linkedin to social handlers
     }
   },
   {
     package: "decidim-admin",
     files: {
-      "/app/commands/decidim/admin/update_organization.rb" => "6f02b3ece9f7039d5179360d42704469", # add linkedin to social handlers
-      "/app/forms/decidim/admin/organization_form.rb" => "c6e3ae788446753454c45d8e1950517c" # add linkedin to social handlers
+      "/app/commands/decidim/admin/update_organization.rb" => "21efef30224b59f0df134c3e6f14e258", # add linkedin to social handlers
+      "/app/forms/decidim/admin/organization_form.rb" => "3f6d0d8a6a58f95688804f82593e4bff" # add linkedin to social handlers
     }
   }
 ]
