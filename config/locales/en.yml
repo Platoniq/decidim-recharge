@@ -9,6 +9,10 @@ en:
     decidim:
       footer:
         cc_by_license: Creative Commons License by SA
+        open_data: Download Open Data files
+        recharge_title: Recharge
+        sign_up: Sign Up
+        terms_of_service: Terms and Conditions
       social_media_links:
         follow_us: 'Follow us:'
         linkedin: "%{organization} at LinkedIn"

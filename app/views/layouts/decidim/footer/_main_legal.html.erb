@@ -1,0 +1,16 @@
+<%# The wrapper keeps the site's custom style, which hides the first item of this list, from hiding a real link %>
+<div>
+  <ul class="flex flex-col gap-6 md:flex-row md:gap-10 text-sm text-white [&_a]:underline">
+    <% if (cookies_page = Decidim::StaticPage.find_by(organization: current_organization, slug: "cookies-policy")) %>
+      <li>
+        <%= link_to translated_attribute(cookies_page.title), decidim.page_path(cookies_page) %>
+      </li>
+    <% end %>
+    <li>
+      <%= link_to t("layouts.decidim.footer.terms_of_service"), decidim.page_path("terms-of-service") %>
+    </li>
+    <li>
+      <a href="#" role="button" data-dialog-open="dc-modal"><%= t("layouts.decidim.footer.data_consent_settings") %></a>
+    </li>
+  </ul>
+</div>

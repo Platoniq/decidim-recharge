@@ -1,0 +1,173 @@
+// Styles of two HTML blocks of the Knowledge Base process. They used to be inside the
+// blocks, but Decidim removes <style>, <script> and <button> from HTML blocks since 0.31.5.
+
+.kb-stack-image {
+  height: 300px;
+  overflow: hidden;
+}
+
+.carousel-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 0 70px;
+
+  .carousel-wrapper {
+    overflow: hidden;
+    position: relative;
+  }
+
+  .carousel-slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+
+  .carousel-slide {
+    min-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .knowledge-base-toolbox {
+    max-width: 100%;
+    margin: auto;
+    padding: 2rem;
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+  }
+
+  .toolbox-content {
+    width: 50%;
+    padding-right: 2rem;
+  }
+
+  .toolbox-content h1 {
+    margin: 0 0 1rem;
+  }
+
+  .toolbox-content p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: background-color 0.2s;
+  }
+
+  .toolbox-image {
+    width: 50%;
+  }
+
+  .toolbox-image img {
+    width: 100%;
+    height: 15rem;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    z-index: 10;
+  }
+
+  .carousel-nav:hover {
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  .carousel-nav.prev {
+    left: 10px;
+  }
+
+  .carousel-nav.next {
+    right: 10px;
+  }
+
+  .carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    background: white;
+  }
+
+  .indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ddd;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .indicator.active {
+    background: #007bff;
+  }
+
+  .external-icon {
+    width: 0.75em;
+    height: 0.75em;
+    display: inline-block;
+  }
+
+  @media (max-width: 768px) {
+    padding: 0 50px;
+
+    .knowledge-base-toolbox {
+      flex-direction: column !important;
+      padding: 1rem;
+    }
+
+    .toolbox-content {
+      width: 100% !important;
+      padding-right: 0;
+      margin-bottom: 1rem;
+    }
+
+    .toolbox-image {
+      width: 100% !important;
+    }
+
+    .carousel-nav {
+      width: 40px;
+      height: 40px;
+      font-size: 16px;
+    }
+
+    .carousel-nav.prev {
+      left: 10px;
+    }
+
+    .carousel-nav.next {
+      right: 10px;
+    }
+  }
+}

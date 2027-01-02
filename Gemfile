@@ -3,20 +3,18 @@
 source "https://rubygems.org"
 
 ruby RUBY_VERSION
-DECIDIM_VERSION = "0.28.6"
+DECIDIM_VERSION = "0.31.9"
 
 gem "decidim", DECIDIM_VERSION
 gem "decidim-conferences", DECIDIM_VERSION
-# gem "decidim-consultations", DECIDIM_VERSION
-# gem "decidim-elections", DECIDIM_VERSION
 # gem "decidim-initiatives", DECIDIM_VERSION
 # gem "decidim-templates", DECIDIM_VERSION
 
-gem "decidim-alternative_landing", git: "https://github.com/Platoniq/decidim-module-alternative_landing", branch: "main"
-gem "decidim-decidim_awesome", git: "https://github.com/decidim-ice/decidim-module-decidim_awesome", branch: "release/0.28-stable"
-gem "decidim-direct_verifications", git: "https://github.com/Platoniq/decidim-verifications-direct_verifications"
-gem "decidim-extra_user_fields", git: "https://github.com/PopulateTools/decidim-module-extra_user_fields", branch: "main"
-gem "decidim-term_customizer", git: "https://github.com/mainio/decidim-module-term_customizer", branch: "main"
+gem "decidim-alternative_landing", git: "https://github.com/Platoniq/decidim-module-alternative_landing", branch: "release/0.31-stable"
+gem "decidim-decidim_awesome", git: "https://github.com/decidim-ice/decidim-module-decidim_awesome", branch: "release/0.31-stable"
+gem "decidim-direct_verifications", git: "https://github.com/Platoniq/decidim-verifications-direct_verifications", branch: "release/0.31-stable"
+gem "decidim-extra_user_fields", git: "https://github.com/openpoke/decidim-module-extra_user_fields", branch: "release/0.31-stable"
+gem "decidim-term_customizer", git: "https://github.com/mainio/decidim-module-term_customizer", branch: "release/0.31-stable"
 
 gem "bootsnap", "~> 1.3"
 
@@ -27,14 +25,12 @@ gem "faker"
 
 gem "wicked_pdf", "~> 2.1"
 
-gem "base64", "0.1.1"
-gem "stringio", "3.0.1"
-
 gem "sidekiq", "~> 6.0"
 gem "sidekiq-cron"
 
-gem "ffi", "1.15.0"
-gem "mini_portile2", "~> 2.8", ">= 2.8.5"
+# The server runs Ubuntu 20.04 (glibc 2.31) and the precompiled nokogiri 1.20 needs glibc 2.34.
+# Remove this line once the server runs Ubuntu 22.04 or newer.
+gem "nokogiri", "~> 1.19.8"
 
 group :development, :test do
   gem "byebug", "~> 11.0", platform: :mri
@@ -46,9 +42,9 @@ group :development, :test do
 end
 
 group :development do
-  gem "letter_opener_web", "~> 1.3"
+  gem "letter_opener_web", "~> 2.0"
   gem "listen", "~> 3.1"
-  gem "web-console", "~> 4.0"
+  gem "web-console", "~> 4.2"
 
   gem "capistrano", "~> 3.14"
   gem "capistrano-bundler"

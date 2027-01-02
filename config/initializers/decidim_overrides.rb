@@ -7,6 +7,6 @@ Rails.application.config.to_prepare do
   Decidim::Organization.const_set(:SOCIAL_HANDLERS, (original_social_handlers + [:linkedin]).freeze)
 
   # Other overrides
-  Decidim::Admin::UpdateOrganization.include(Decidim::Admin::UpdateOrganizationOverride)
+  Decidim::Admin::UpdateOrganization.prepend(Decidim::Admin::UpdateOrganizationOverride)
   Decidim::Admin::OrganizationForm.include(Decidim::Admin::OrganizationFormOverride)
 end

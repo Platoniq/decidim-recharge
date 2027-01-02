@@ -49,3 +49,16 @@
   background: var(--primary);
   color: $black !important;
 }
+
+// The links to Meetings and Activity are not shown in the header
+#main-bar .main-bar__links-desktop__item-wrapper {
+  display: none;
+}
+
+#main-bar .main-bar__links-mobile__login {
+  color: $black;
+}
+
+.main-footer .footer__nav ul li a {
+  font-weight: 400 !important;
+}

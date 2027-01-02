@@ -1,6 +1,7 @@
 # frozen_string_literal: true
-# This migration comes from decidim_proposals (originally 20200306123652)
 
+# This migration comes from decidim_proposals (originally 20200306123652)
+# This file has been modified by `decidim upgrade:migrations` task on 2027-01-01 19:12:23 UTC
 class PublishExistingProposalsState < ActiveRecord::Migration[5.2]
   def up
     execute <<-SQL.squish
